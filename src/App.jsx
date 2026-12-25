@@ -7,6 +7,7 @@ import Diagnoses from "./pages/Diagnoses";
 import Home from "./pages/Home";
 import References from "./pages/References";
 import Services from "./pages/Services";
+import ContactForm from "./components/ContactForm";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
             <Route path="/diagnoser" element={<Diagnoses />} />
             <Route path="/referenser" element={<References />} />
             <Route path="/kontakt" element={<Contact />} />
+            <Route path="/kontaktformular" element={<ContactForm />} />
           </Routes>
         </div>
 
